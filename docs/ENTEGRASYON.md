@@ -23,4 +23,4 @@ Düzeltmeler:
 - Web tasarımının sahibi olan dalın `web/style.css` dosyası birebir korunmuştur. `prefers-color-scheme: dark` cihaz tercihini izler; entegrasyon ayrı tema dayatmaz. LED satırı mevcut `status-row`, `status-desc` ve `mono` sınıflarını kullanır. Ölçüm/kalibrasyon ayrıntıları korunur.
 - Mevcut görev testleri korundu/güncellendi; gerçek measurement.cpp ve GPIO modülünü taklit ADC ile sınayan regresyon testleri eklendi.
 
-Bu sürümün kullanıcı cihazında yüklenmesi, canlı web ölçümü ve pil çıkarma/yeniden takma denemesi 11 Aralık 2026'da doğrulandı. Multimetre karşılaştırması tek gerilim noktasıyla sınırlıdır; fiziksel LED ve şarj testleri bekler. Sonuçlar `docs/test-kayitlari/2026-12-11-esp32-web.md` içinde ayrı kaydedilmiştir. Eski görev belgelerindeki tamamlandı ifadeleri, bu entegrasyonun fiziksel test kanıtı değildir.
+Bu sürümün kullanıcı cihazında yüklenmesi, canlı web ölçümü ve pil çıkarma/yeniden takma denemesi 11 Aralık 2026'da doğrulandı. Multimetre karşılaştırması tek gerilim noktasıyla sınırlıdır; fiziksel LED ve şarj testleri bekler. Eski görev belgelerindeki tamamlandı ifadeleri, bu entegrasyonun fiziksel test kanıtı değildir.

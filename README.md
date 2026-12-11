@@ -75,4 +75,4 @@ pio run -d firmware
 
 İlki bilgisayarda C++ çekirdek, gerçek ölçüm/LED kodu ve JSON akışını taklit ADC/GPIO ile, web katmanını taklit DOM ile test eder. Gerçek kart testi değildir. İkincisi ESP32 firmware'ini derler. `verification/` yazılım kontrollerini içerir.
 
-11 Aralık 2026'da kullanıcı ESP32'ye `1.2.0-entegre-led` sürümünü COM17 üzerinden yükledi; telefonda canlı ölçüm ve pil çıkarma/yeniden takma denemesi çalıştı. Aynı ölçümde multimetre 3,75–3,76 V, web 3,77–3,78 V gösterdi. Bu tek gerilim noktasındaki karşılaştırmadır; tüm aralık kalibrasyonu veya gerçek kapasite testi değildir. Fiziksel LED ve şarj denemeleri bekliyor. Ayrıntılar: [donanım test kaydı](docs/test-kayitlari/2026-12-11-esp32-web.md).
+11 Aralık 2026'da kullanıcı ESP32'ye `1.2.0-entegre-led` sürümünü COM17 üzerinden yükledi; telefonda canlı ölçüm ve pil çıkarma/yeniden takma denemesi çalıştı. Aynı ölçümde multimetre 3,75–3,76 V, web 3,77–3,78 V gösterdi. Bu tek gerilim noktasındaki karşılaştırmadır; tüm aralık kalibrasyonu veya gerçek kapasite testi değildir. Fiziksel LED ve şarj denemeleri bekliyor.

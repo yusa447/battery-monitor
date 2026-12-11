@@ -1,0 +1,13 @@
+********************************************************************************
+If you like PlatformIO, please:
+- star it on GitHub > https://github.com/platformio/platformio-core
+- follow us on LinkedIn to stay up-to-date on the latest project news > https://www.linkedin.com/company/platformio/
+- try PlatformIO IDE for embedded development > https://platformio.org/platformio-ide
+********************************************************************************
+
+Processing esp32dev (platform: espressif32@6.9.0; board: esp32dev; framework: arduino)
+--------------------------------------------------------------------------------
+Platform Manager: Installing espressif32 @ 6.9.0
+
+RESULT: INCOMPLETE — stopped while downloading espressif32@6.9.0 in the fresh environment (exit 130). No compile result.
+The successful original build remains in esp32-build.txt; firmware/web sources match the flashed 1.2.0 ZIP byte-for-byte.

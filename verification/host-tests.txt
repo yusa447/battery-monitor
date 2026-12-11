@@ -1,0 +1,21 @@
++ /usr/bin/g++ -std=c++17 -Wall -Wextra -Werror -Ifirmware/lib/BatteryCore/src -Itests/fakes -Ifirmware/include firmware/lib/BatteryCore/src/BatteryCore.cpp tests/test_battery_core.cpp -o /tmp/battery-led-tests-hein_csd/core
++ /tmp/battery-led-tests-hein_csd/core
+Tum BatteryCore birim testleri basariyla gecti.
++ /usr/bin/g++ -std=c++17 -Wall -Wextra -Werror -Ifirmware/lib/BatteryCore/src -Itests/fakes -Ifirmware/include firmware/lib/BatteryCore/src/BatteryJson.cpp tests/test_battery_json.cpp -o /tmp/battery-led-tests-hein_csd/json
++ /tmp/battery-led-tests-hein_csd/json
+Tum C++ BatteryJson testleri basariyla gecti.
++ /usr/bin/g++ -std=c++17 -Wall -Wextra -Werror -Ifirmware/lib/BatteryCore/src -Itests/fakes -Ifirmware/include firmware/lib/BatteryCore/src/BatteryCore.cpp firmware/lib/BatteryCore/src/BatteryJson.cpp firmware/src/measurement.cpp firmware/src/battery_leds.cpp tests/test_measurement_leds.cpp -o /tmp/battery-led-tests-hein_csd/measurement_leds
++ /tmp/battery-led-tests-hein_csd/measurement_leds
+PASS: real measurement/LED GPIO/JSON, calibrated mV, %47->2 LEDs, invalid/recovery/stale/trim/rollover.
++ /usr/bin/g++ -std=c++17 -Wall -Wextra -Werror -Ifirmware/lib/BatteryCore/src -Itests/fakes -I/tmp/battery-led-tests-hein_csd -Ifirmware/include firmware/lib/BatteryCore/src/BatteryCore.cpp firmware/src/measurement.cpp tests/test_charge_signals.cpp -o /tmp/battery-led-tests-hein_csd/charge
++ /tmp/battery-led-tests-hein_csd/charge
+PASS: optional inputs simulated: 1500ms debounce, ambiguous=unknown, fault, real presence input.
++ /usr/bin/g++ -std=c++17 -Wall -Wextra -Werror -Ifirmware/lib/BatteryCore/src -Itests/fakes -I/tmp/battery-led-tests-hein_csd -Ifirmware/include firmware/lib/BatteryCore/src/BatteryCore.cpp firmware/src/measurement.cpp firmware/src/battery_leds.cpp /tmp/battery-led-tests-hein_csd/disabled.cpp -o /tmp/battery-led-tests-hein_csd/disabled
++ /tmp/battery-led-tests-hein_csd/disabled
++ node tests/test_web_client.mjs
+Tum JavaScript model.js dogrulama testleri basariyla gecti.
++ node tests/test_web_integration.cjs
+PASS: actual model -> app -> UI; 17 requests, LED boundaries, invalid/removal/recovery/offline/stuck/stale, charge rendering.
++ python3 firmware/scripts/embed_web.py
+[embed_web] Uretildi: /workspace/scratch/501e4811d135/battery-monitor/firmware/include/web_assets.h
+PASS: all host regression checks (hardware accuracy requires a multimeter).

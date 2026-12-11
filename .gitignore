@@ -1,0 +1,7 @@
+.pio/
+.venv/
+__pycache__/
+*.pyc
+firmware/include/web_assets.h
+firmware/include/network_config.h
+build/
